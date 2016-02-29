@@ -1,6 +1,6 @@
 ### User Story One
-   Card: As a player, I want to place bets on the table. So that, I can win bets from the dealer in the game.
-   Conversation: Since the player can see how many bets left in his hand, the game will give him several bet options to  put bets on the table. Bet options are: $1, $5, $10, $20. Programmers will assign buttons to those values and call functions to put bet.
+   Card: As a player, I want to place bets on the table. So that, I can win bets from the dealer in the game.<br>
+   Conversation: Since the player can see how many bets left in his hand, the game will give him several bet options to  put bets on the table. Bet options are: $1, $5, $10, $20. Programmers will assign buttons to those values and call functions to put bet.<br>
    Confirmation: Users can click buttons to place bets until all bets placed. 
 
 ### User Story Two
