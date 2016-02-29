@@ -5,7 +5,7 @@
 
 ### User Story Two
    Card: As a player, I want to get cards from the dealer. So that, I can start to play the game.
-   Conversation: As the game rule says, players can continually get a card until burst. Programmers will add a “hit” button that can be clicked to deal card. Another flag function will be called with the dealing card function to check whether it is burst.   
+   Conversation: As the game rule says, players can continually get a card until burst. Programmers will add a “hit” button that can be clicked to deal card. Another flag function will be called with the dealing card function to check whether it is burst.
    Confirmation: Player can click “Hit” button to get a card until burst.
 
    
