@@ -1,9 +1,9 @@
 ### User Story One
-   Card: As a player, I want to place bets on the table. So that, I can win bets from the dealer in the game.<br>
+   Card: As a player, I want to split card. So that, I can split two cards with the same value into two different hands.<br>
 
-   Conversation: Since the player can see how many bets left in his hand, the game will give him several bet options to  put bets on the table. Bet options are: $1, $5, $10, $20. Programmers will assign buttons to those values and call functions to put bet.<br>
+   Conversation: Since the player wants to split two cards with the same value into different hands. We decide to add a "split" button on the web page. Behind the button, there is a split function. This function will move the second card in the initial hand to the second hand and deal each hand a card.<br>
 
-   Confirmation: Users can click buttons to place bets until all bets placed. 
+   Confirmation: Users can click buttons to split card when the initial hand has two cards with some value. 
 
 ### User Story Two
    Card: As a player, I want to get cards from the dealer. So that, I can start to play the game.<br>
