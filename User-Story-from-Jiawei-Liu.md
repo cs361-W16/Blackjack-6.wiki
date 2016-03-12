@@ -12,5 +12,7 @@ Conversation: Not everybody knows how to play Black Jack, therefore, I need a in
 Confirmation: the programmer will add a introduction part on the game webpage to teach user the rules of Black Jack.<br>
 ###[Three]
 Card: As a player, I want a nice game webpage, so that I can recognize every card easily and enjoy this game.<br>
+
 Conversation: If the game doesn't have a nice format UI page, it cannot catch player's eyes, so a nice game UI is necessary for player.<br>
+
 Conversation: the programmer will use CSS to format webpage, and make it looks nice and formated.
