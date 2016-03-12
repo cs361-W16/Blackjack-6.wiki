@@ -15,4 +15,4 @@ Card: As a player, I want a nice game webpage, so that I can recognize every par
 
 Conversation: If the game doesn't have a nice format UI page, it cannot catch player's eyes, so a nice game UI is necessary for player.<br>
 
-Conversation: the programmer will use CSS to format webpage, and make it looks nice and formated.
+Confirmation: the programmer will use CSS to format webpage, and make it looks nice and formated.
