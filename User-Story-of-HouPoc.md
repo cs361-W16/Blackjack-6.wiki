@@ -10,7 +10,7 @@
    
    Conversation: As the game rule says, players can continually get a card until burst. Programmers will add a “hit” button that can be clicked to deal card. Another flag function will be called with the dealing card function to check whether it is burst.<br>
  
-  Confirmation: Player can click “Hit” button to get a card until burst.<br>
+  Confirmation: Player can click “Hit” button to get a card until burst. Once it is burst, the program will freeze all buttons except "again" button and assign bets to the dealer <br>
 
 ### User Story Three
   Card: As a player, I want to stay in the game. So that I can know who will win the game.<br>
