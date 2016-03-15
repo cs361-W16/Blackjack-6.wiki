@@ -3,7 +3,7 @@
 
    Conversation: Since the player wants to split two cards with the same value into different hands. We decide to add a "split" button on the web page. Behind the button, there is a split function. This function will move the second card in the initial hand to the second hand and deal each hand a card.<br>
 
-   Confirmation: Users can click buttons to split card when the initial hand has two cards with some value. 
+   Confirmation: Users can click "Split" buttons to split card when the initial hand has two cards with some value.New cards will show in the other column. 
 
 ### User Story Two
    Card: As a player, I want to get cards from the dealer. So that, I can start to play the game.<br>
